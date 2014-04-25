@@ -1,2 +1,2 @@
-* [jb55/lazy-map-generator](https://github.com/jb55/lazy-map-generator) - map
-* [jb55/lazy-take-generator](https://github.com/jb55/lazy-take-generator) - take
+* [jb55/lazy-map-generator](https://github.com/jb55/lazy-map-generator) - transform a generator
+* [jb55/lazy-take-generator](https://github.com/jb55/lazy-take-generator) - take `n` values from a generator
