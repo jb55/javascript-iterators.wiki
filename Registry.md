@@ -1,6 +1,6 @@
 ### Higher Order Generators
 
-Functions that return generator functions
+Functions that take and return generator functions
 
 * [jb55/map-generator](https://github.com/jb55/map-generator) - transform a generator function
 * [jb55/take-generator](https://github.com/jb55/take-generator) - take `n` values from a generator function
