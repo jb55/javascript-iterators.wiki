@@ -1,2 +1,15 @@
-* [jb55/map-generator](https://github.com/jb55/map-generator) - transform a generator
-* [jb55/take-generator](https://github.com/jb55/take-generator) - take `n` values from a generator
+### Higher Order Generators
+
+Functions that return generator functions
+
+* [jb55/map-generator](https://github.com/jb55/map-generator) - transform a generator function
+* [jb55/take-generator](https://github.com/jb55/take-generator) - take `n` values from a generator function
+
+### Folds
+
+* [jb55/reduce-generator](https://github.com/jb55/reduce-generator) - reduce a generator or generator function
+
+### Generators
+
+* [jb55/range-generator](https://github.com/jb55/range-generator) - Exclusive range generator
+* [jb55/naturals](https://github.com/jb55/naturals) - Natural number generator
