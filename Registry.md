@@ -3,6 +3,7 @@
 These functions work on all [Iterator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/The_Iterator_protocol)-like objects, including generators
 
 * [jb55/map-iterator](https://github.com/jb55/map-iterator) - transform an iterator
+* [jb55/filter-iterator](https://github.com/jb55/filter-iterator) - filter an iterator
 * [jb55/skip-iterator](https://github.com/jb55/skip-iterator) - skip `n` values of an interator
 * [jb55/take-iterator](https://github.com/jb55/take-iterator) - take `n` values from an iterator
 * [jb55/reduce-iterator](https://github.com/jb55/reduce-iterator) - reduce iterated values into a single value
