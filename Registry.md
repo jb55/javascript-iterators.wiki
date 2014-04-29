@@ -5,6 +5,7 @@ These functions work on all [Iterator](https://developer.mozilla.org/en-US/docs/
 * [jb55/map-iterator](https://github.com/jb55/map-iterator) - transform an iterator
 * [jb55/filter-iterator](https://github.com/jb55/filter-iterator) - filter an iterator
 * [jb55/groupby-iterator](https://github.com/jb55/groupby-iterator) - groupBy for iterators
+* [jb55/sortby-iterator](https://github.com/jb55/sortby-iterator) - sortBy for iterators
 * [jb55/skip-iterator](https://github.com/jb55/skip-iterator) - skip `n` values of an interator
 * [jb55/take-iterator](https://github.com/jb55/take-iterator) - take `n` values from an iterator
 * [jb55/unshift-iterator](https://github.com/jb55/unshift-iterator) - add a value to the beginning of an iterator
