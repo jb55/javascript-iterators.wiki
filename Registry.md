@@ -12,6 +12,8 @@ These functions work on all [Iterator](https://developer.mozilla.org/en-US/docs/
 * [jb55/unshift-iterator](https://github.com/jb55/unshift-iterator) - add a value to the beginning of an iterator
 * [jb55/reduce-iterator](https://github.com/jb55/reduce-iterator) - reduce iterated values into a single value
 * [jb55/iterator-length](https://github.com/jb55/iterator-length) - count the number of elements in an iterator
+* [jb55/str-iterator](https://github.com/jb55/str-iterator) - string character iterators
+* [jb55/toarray-iterator](https://github.com/jb55/toarray-iterator) - convert an iterator to an array
 
 ### Temporary
 
