@@ -14,6 +14,7 @@ These functions work on all [Iterator](https://developer.mozilla.org/en-US/docs/
 * [jb55/iterator-length](https://github.com/jb55/iterator-length) - count the number of elements in an iterator
 * [jb55/str-iterator](https://github.com/jb55/str-iterator) - string character iterators
 * [jb55/toarray-iterator](https://github.com/jb55/toarray-iterator) - convert an iterator to an array
+* [brianloveswords/iterator-stream](https://github.com/brianloveswords/iterator-stream) - convert an iterator to stream
 
 ### Temporary
 
